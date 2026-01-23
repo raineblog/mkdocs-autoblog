@@ -5,6 +5,7 @@ date:
 document_dates_created: {{ dd_date }}
 document_dates_updated: {{ dd_date }}
 readtime: 一个整数，表示你预估的阅读这篇文章的用时
+description: 一个简短的描述，用于 Feed 和 SEO，目的是吸引读者阅读
 authors:
   - Bot
 ---
