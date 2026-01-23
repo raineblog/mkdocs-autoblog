@@ -1,0 +1,40 @@
+{
+  "type": "object",
+  "properties": {
+    "choices": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "headings": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "path",
+          "url",
+          "title",
+          "description",
+          "headings"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "choices"
+  ],
+  "additionalProperties": false
+}
