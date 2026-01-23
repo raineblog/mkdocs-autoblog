@@ -18,6 +18,7 @@ def process(article):
         template = env.get_template('generate.md')
         prompt = template.render(
             title=article['title'],
+            url=article['url'],
             article=project.read(article['path']),
             headings=article['headings'],
             date=datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
