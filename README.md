@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RainPPR/mkdocs-autoblog/blob/main/LICENSE"><img src="https://img.shields.io/github/license/RainPPR/mkdocs-autoblog" alt="License"></a>
-  <a href="https://ghcr.io/rainppr/mkdocs-autoblog"><img src="https://img.shields.io/badge/docker-ghcr.io-blue" alt="Docker"></a>
+  <a href="https://github.com/raineblog/mkdocs-autoblog/blob/main/LICENSE"><img src="https://img.shields.io/github/license/raineblog/mkdocs-autoblog" alt="License"></a>
+  <a href="https://ghcr.io/raineblog/mkdocs-autoblog"><img src="https://img.shields.io/badge/docker-ghcr.io-blue" alt="Docker"></a>
   <img src="https://img.shields.io/badge/python-3.12+-green" alt="Python Version">
 </p>
 
@@ -37,7 +37,7 @@
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/RainPPR/mkdocs-autoblog.git
+   git clone https://github.com/raineblog/mkdocs-autoblog.git
    cd mkdocs-autoblog
    ```
 
@@ -89,7 +89,7 @@ docker run --env-file .env -v $(pwd)/docs:/app/docs mkdocs-autoblog
 
 Or use the pre-built image from GitHub Container Registry:
 ```bash
-docker pull ghcr.io/rainppr/mkdocs-autoblog:latest
+docker pull ghcr.io/raineblog/mkdocs-autoblog:latest
 ```
 
 ## 📁 Project Structure
