@@ -15,7 +15,7 @@ def get_provider():
 def get_choice(prompt):
     provider = get_provider()
     model = os.environ.get("PROVIDER_MODEL")
-    config = { "reasoning_effort": "high" }
+    config = {} # { "reasoning_effort": "high" }
     with open(script_dir / "../src/schema.json", "r", encoding="utf-8") as f:
         schema = json.load(f)
     response = provider.answer(
@@ -36,7 +36,7 @@ def get_choice(prompt):
 def get_post(prompt):
     provider = get_provider()
     model = os.environ.get("PROVIDER_MODEL")
-    config = { "reasoning_effort": "high" }
+    config = {} # { "reasoning_effort": "high" }
     response = provider.answer(
         model=model,
         config=config,
